@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add a viewing from a screenshot — Slotted</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F6E68',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E8F3F1',
+        'on-primary-container': '#0F6E68',
+        'surface': '#F7F7F5',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F0EC',
+        'on-surface': '#121826',
+        'on-surface-variant': '#6B6F76',
+        'outline': '#6B6F76',
+        'outline-variant': '#E6E5E1',
+        'amber': '#C77700',
+        'amber-text': '#8A5100',
+        'neutral-muted': '#585E6F',
+        'warning-container': '#FFEEE0',
+        'on-warning-container': '#693C00',
+        'error': '#B4453C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#85231D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'row-min': '64px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '16px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="sticky top-0 z-20 bg-surface px-lg pt-lg pb-md border-b border-outline-variant">
+      <div class="flex items-center gap-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to My viewings" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">Add a viewing from a screenshot</h1>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-lg py-lg flex flex-col gap-lg">
+
+      <!-- Top Half: Captured Listing Screenshot with Subtle Scanning Overlay -->
+      <section aria-label="Captured property listing screenshot" class="relative bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden p-lg flex flex-col gap-sm">
+        <!-- Subtle scanning tint & corner brackets -->
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-primary/5"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute top-sm left-sm w-4 h-4 border-t-2 border-l-2 border-primary"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute top-sm right-sm w-4 h-4 border-t-2 border-r-2 border-primary"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute bottom-sm left-sm w-4 h-4 border-b-2 border-l-2 border-primary"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute bottom-sm right-sm w-4 h-4 border-b-2 border-r-2 border-primary"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute left-0 right-0 top-1/2 border-t border-primary/50"></div>
+
+        <!-- Schematic Listing Screenshot Content (no stock photo) -->
+        <div class="relative flex items-center justify-between gap-sm pb-xs border-b border-outline-variant">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant min-w-0 truncate">rightmove.co.uk/properties/15490122</span>
+          <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-sm py-xs rounded-full bg-primary-container text-on-primary-container shrink-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Scanned</span>
+          </span>
+        </div>
+
+        <div class="relative flex flex-col gap-xs pt-xs">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">GBP 2,400 pcm</span>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">22 Pinner View, Harrow HA1</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">3 bedrooms · Semi-detached · Unfurnished</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant pt-xs">Marketed by Harrowgate Residential</p>
+        </div>
+      </section>
+
+      <!-- Bottom Half: "We found this" Editable Card -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden" aria-labelledby="extracted-heading">
+        <div class="px-lg py-md border-b border-outline-variant">
+          <h2 id="extracted-heading" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+            We found this
+          </h2>
+        </div>
+
+        <div class="divide-y divide-outline-variant">
+          <!-- Address -->
+          <div class="px-lg py-md min-h-row-min flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs min-w-0 flex-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Address</span>
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">22 Pinner View, Harrow HA1</span>
+            </div>
+            <button type="button" aria-label="Edit Address" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+          </div>
+
+          <!-- Price -->
+          <div class="px-lg py-md min-h-row-min flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs min-w-0 flex-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Price</span>
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface tabular-nums">GBP 2,400 pcm</span>
+            </div>
+            <button type="button" aria-label="Edit Price" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+          </div>
+
+          <!-- Agency -->
+          <div class="px-lg py-md min-h-row-min flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs min-w-0 flex-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Agency</span>
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">Harrowgate Residential</span>
+            </div>
+            <button type="button" aria-label="Edit Agency" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+          </div>
+
+          <!-- Bedrooms -->
+          <div class="px-lg py-md min-h-row-min flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs min-w-0 flex-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Bedrooms</span>
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface tabular-nums">3</span>
+            </div>
+            <button type="button" aria-label="Edit Bedrooms" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Actions -->
+    <footer class="mt-auto bg-surface px-lg pt-md pb-xl flex flex-col items-center gap-md">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center bg-primary text-on-primary rounded-md px-lg py-md min-h-[48px] transition-colors duration-state-change ease-state-change hover:opacity-95 active:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Add to my viewings</span>
+      </button>
+
+      <button type="button" class="py-xs px-md text-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <span data-design-text-token="label-md" class="font-label text-label-md">Enter manually instead</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>
