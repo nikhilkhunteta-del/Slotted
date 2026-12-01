@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My viewings — Slotted</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F6E68',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E8F3F1',
+        'on-primary-container': '#0F6E68',
+        'surface': '#F7F7F5',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F0EC',
+        'on-surface': '#121826',
+        'on-surface-variant': '#6B6F76',
+        'outline': '#6B6F76',
+        'outline-variant': '#E6E5E1',
+        'amber': '#C77700',
+        'amber-text': '#8A5100',
+        'neutral-muted': '#585E6F',
+        'warning-container': '#FFEEE0',
+        'on-warning-container': '#693C00',
+        'error': '#B4453C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#85231D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'row-min': '64px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '16px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header + Week Selector -->
+    <header class="sticky top-0 z-20 bg-surface px-lg pt-lg pb-md border-b border-outline-variant flex flex-col gap-md">
+      <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">My viewings</h1>
+
+      <!-- Week Selector Strip -->
+      <div role="tablist" aria-label="Week days" class="grid grid-cols-7 gap-xs">
+        <button role="tab" aria-selected="false" type="button" class="py-xs rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface-variant flex flex-col items-center justify-center hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">M</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">30</span>
+        </button>
+        <button role="tab" aria-selected="false" type="button" class="py-xs rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface-variant flex flex-col items-center justify-center hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">T</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">1</span>
+        </button>
+        <button role="tab" aria-selected="false" type="button" class="py-xs rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface-variant flex flex-col items-center justify-center hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">W</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">2</span>
+        </button>
+        <button role="tab" aria-selected="false" type="button" class="py-xs rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface-variant flex flex-col items-center justify-center hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">T</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">3</span>
+        </button>
+        <button role="tab" aria-selected="false" type="button" class="py-xs rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface-variant flex flex-col items-center justify-center hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">F</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">4</span>
+        </button>
+        <button role="tab" aria-selected="true" type="button" class="py-xs rounded-sm border border-primary bg-primary text-on-primary flex flex-col items-center justify-center transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">S</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">5</span>
+        </button>
+        <button role="tab" aria-selected="false" type="button" class="py-xs rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface-variant flex flex-col items-center justify-center hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">S</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">6</span>
+        </button>
+      </div>
+
+      <!-- Day Summary -->
+      <div class="flex flex-col gap-xs">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+          Saturday 5 December
+        </h2>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">
+          4 viewings - 1h 20m of travel
+        </p>
+      </div>
+    </header>
+
+    <!-- Main Multi-Agency Diary -->
+    <main class="flex-1 px-lg py-lg flex flex-col">
+
+      <!-- Viewing 1: Harrowgate Residential -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest border border-outline-variant rounded-md p-md min-h-row-min flex items-start justify-between gap-md">
+        <div class="flex flex-col gap-xs min-w-0 flex-1">
+          <div class="flex items-center justify-between gap-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">10:00</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Harrow, HA1</span>
+          </div>
+          <h3 data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">2-bed flat, 14 Station Road</h3>
+          <div class="flex items-center gap-xs">
+            <span class="material-symbols-outlined text-[15px] text-on-surface-variant shrink-0" aria-hidden="true">apartment</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Harrowgate Residential</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[20px] text-on-surface-variant shrink-0 pt-xs" aria-hidden="true">chevron_right</span>
+      </article>
+
+      <!-- Travel Connector 1 -->
+      <div class="pl-lg py-xs flex items-center gap-md">
+        <div class="w-px h-7 bg-outline-variant shrink-0"></div>
+        <div class="flex items-center gap-xs text-on-surface-variant">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">directions_subway</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">18 min by tube</span>
+        </div>
+      </div>
+
+      <!-- Viewing 2: Brampton & Co Lettings -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest border border-outline-variant rounded-md p-md min-h-row-min flex items-start justify-between gap-md">
+        <div class="flex flex-col gap-xs min-w-0 flex-1">
+          <div class="flex items-center justify-between gap-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">11:00</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Wembley Park, HA9</span>
+          </div>
+          <h3 data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">1-bed flat, 8 Market Street</h3>
+          <div class="flex items-center gap-xs">
+            <span class="material-symbols-outlined text-[15px] text-on-surface-variant shrink-0" aria-hidden="true">apartment</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Brampton &amp; Co Lettings</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[20px] text-on-surface-variant shrink-0 pt-xs" aria-hidden="true">chevron_right</span>
+      </article>
+
+      <!-- Travel Connector 2 -->
+      <div class="pl-lg py-xs flex items-center gap-md">
+        <div class="w-px h-7 bg-outline-variant shrink-0"></div>
+        <div class="flex items-center gap-xs text-on-surface-variant">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">directions_subway</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">34 min by tube</span>
+        </div>
+      </div>
+
+      <!-- Viewing 3: Foxton & Webb -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest border border-outline-variant rounded-md p-md min-h-row-min flex items-start justify-between gap-md">
+        <div class="flex flex-col gap-xs min-w-0 flex-1">
+          <div class="flex items-center justify-between gap-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">13:00</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ealing Broadway, W5</span>
+          </div>
+          <h3 data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">Studio, 5a Victoria Terrace</h3>
+          <div class="flex items-center gap-xs">
+            <span class="material-symbols-outlined text-[15px] text-on-surface-variant shrink-0" aria-hidden="true">apartment</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Foxton &amp; Webb</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[20px] text-on-surface-variant shrink-0 pt-xs" aria-hidden="true">chevron_right</span>
+      </article>
+
+      <!-- Travel Connector 3 (Tight gap flagged in amber) -->
+      <div class="pl-lg py-xs flex items-center gap-md">
+        <div class="w-px h-9 bg-amber shrink-0"></div>
+        <div class="flex flex-wrap items-center gap-sm">
+          <div class="flex items-center gap-xs text-on-surface-variant">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">directions_bus</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">28 min by bus</span>
+          </div>
+          <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-sm py-xs rounded-full bg-warning-container text-on-warning-container shrink-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">Tight - 12 min gap</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Viewing 4: Thameside Property -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest border border-outline-variant rounded-md p-md min-h-row-min flex items-start justify-between gap-md">
+        <div class="flex flex-col gap-xs min-w-0 flex-1">
+          <div class="flex items-center justify-between gap-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">14:00</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Chiswick, W4</span>
+          </div>
+          <h3 data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">2-bed flat, 41 High St</h3>
+          <div class="flex items-center gap-xs">
+            <span class="material-symbols-outlined text-[15px] text-on-surface-variant shrink-0" aria-hidden="true">apartment</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Thameside Property</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[20px] text-on-surface-variant shrink-0 pt-xs" aria-hidden="true">chevron_right</span>
+      </article>
+
+    </main>
+
+    <!-- Floating Plus Button -->
+    <div class="mt-auto sticky bottom-0 z-20 flex justify-end px-lg pb-lg pointer-events-none">
+      <button data-component-id="button-fab" data-component-type="button" data-component-variant="primary" type="button" aria-label="Add external viewing" class="pointer-events-auto inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary text-on-primary transition-colors duration-state-change ease-state-change hover:opacity-95 active:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">add</span>
+      </button>
+    </div>
+
+  </div>
+
+
+</body></html>
