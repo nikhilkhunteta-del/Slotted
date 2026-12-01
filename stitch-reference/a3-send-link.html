@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Send booking link — Slotted</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F6E68',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E8F3F1',
+        'on-primary-container': '#0F6E68',
+        'surface': '#F7F7F5',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F0EC',
+        'on-surface': '#121826',
+        'on-surface-variant': '#6B6F76',
+        'outline': '#6B6F76',
+        'outline-variant': '#E6E5E1',
+        'amber': '#C77700',
+        'amber-text': '#8A5100',
+        'neutral-muted': '#585E6F',
+        'warning-container': '#FFEEE0',
+        'on-warning-container': '#693C00',
+        'error': '#B4453C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#85231D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'row-min': '64px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '16px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Header -->
+    <header class="sticky top-0 z-20 bg-surface px-lg pt-lg pb-md border-b border-outline-variant">
+      <div class="flex items-center gap-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Send booking link</h1>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-lg py-md flex flex-col gap-md">
+
+      <!-- Property Selector -->
+      <div class="flex flex-col gap-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Property</span>
+        <button type="button" aria-label="Select property: 2-bed flat, 14 Station Road HA1" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-md py-md flex items-center justify-between gap-sm text-left transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">2-bed flat, 14 Station Road HA1</span>
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant shrink-0" aria-hidden="true">expand_more</span>
+        </button>
+      </div>
+
+      <!-- Large Mobile Number Field -->
+      <div class="flex flex-col gap-xs">
+        <label for="tenant-mobile" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">
+          Tenant mobile number
+        </label>
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-md px-lg py-md flex items-center justify-between gap-sm">
+          <input id="tenant-mobile" type="tel" inputmode="numeric" value="07700 900412" class="w-full border-0 p-0 bg-transparent font-headline text-headline-lg text-on-surface tabular-nums focus:ring-0">
+          <span class="material-symbols-outlined text-[20px] text-primary shrink-0" aria-hidden="true">call</span>
+        </div>
+      </div>
+
+      <!-- Visible Numeric Keypad -->
+      <div role="group" aria-label="Numeric keypad" class="grid grid-cols-3 gap-xs bg-surface-container-low border border-outline-variant rounded-md p-sm">
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">1</span>
+        </button>
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">2</span>
+        </button>
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">3</span>
+        </button>
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">4</span>
+        </button>
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">5</span>
+        </button>
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">6</span>
+        </button>
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">7</span>
+        </button>
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">8</span>
+        </button>
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">9</span>
+        </button>
+        <button type="button" aria-label="Plus sign" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">+</span>
+        </button>
+        <button type="button" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">0</span>
+        </button>
+        <button type="button" aria-label="Backspace" class="h-11 rounded-sm bg-surface-container-lowest border border-outline-variant flex items-center justify-center hover:bg-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px] text-on-surface" aria-hidden="true">backspace</span>
+        </button>
+      </div>
+
+      <!-- Segmented Control: SMS / WhatsApp / Email -->
+      <div role="radiogroup" aria-label="Delivery channel" class="grid grid-cols-3 gap-xs bg-surface-container-low border border-outline-variant rounded-md p-xs">
+        <button role="radio" aria-checked="true" type="button" class="py-sm rounded-sm bg-primary text-on-primary flex items-center justify-center transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md">SMS</span>
+        </button>
+        <button role="radio" aria-checked="false" type="button" class="py-sm rounded-sm bg-transparent text-neutral-muted flex items-center justify-center hover:text-on-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md">WhatsApp</span>
+        </button>
+        <button role="radio" aria-checked="false" type="button" class="py-sm rounded-sm bg-transparent text-neutral-muted flex items-center justify-center hover:text-on-surface transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Email</span>
+        </button>
+      </div>
+
+      <!-- Collapsed One-Line Outgoing Message Preview -->
+      <button type="button" aria-expanded="false" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-md py-md flex items-center justify-between gap-sm text-left transition-colors duration-state-change ease-state-change hover:bg-surface-container-low">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">
+          Hi, pick a viewing slot for 14 Station Road...
+        </span>
+        <span class="material-symbols-outlined text-[18px] text-on-surface-variant shrink-0" aria-hidden="true">expand_more</span>
+      </button>
+
+      <!-- Full-Width Primary Button -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center bg-primary text-on-primary rounded-md px-lg py-md min-h-[48px] transition-colors duration-state-change ease-state-change hover:opacity-95 active:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Send link</span>
+      </button>
+
+      <!-- Recently Sent List -->
+      <section class="flex flex-col gap-sm pt-sm">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Recently sent</h2>
+
+        <div class="flex flex-col gap-sm">
+          <!-- Row 1: Booked -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest border border-outline-variant rounded-md px-md py-md min-h-row-min flex items-center justify-between gap-sm">
+            <div class="flex flex-col gap-xs min-w-0 flex-1">
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">Hannah Patel</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">07700 900184 · 09:42</span>
+            </div>
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-sm py-xs rounded-full bg-primary-container text-on-primary-container shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Booked</span>
+            </span>
+          </article>
+
+          <!-- Row 2: Link opened -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest border border-outline-variant rounded-md px-md py-md min-h-row-min flex items-center justify-between gap-sm">
+            <div class="flex flex-col gap-xs min-w-0 flex-1">
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">Liam Murphy</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">07700 900329 · 09:15</span>
+            </div>
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-sm py-xs rounded-full bg-warning-container text-on-warning-container shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Link opened</span>
+            </span>
+          </article>
+
+          <!-- Row 3: Not opened yet -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest border border-outline-variant rounded-md px-md py-md min-h-row-min flex items-center justify-between gap-sm">
+            <div class="flex flex-col gap-xs min-w-0 flex-1">
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">Priya Nair</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">07700 900517 · Yesterday</span>
+            </div>
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-sm py-xs rounded-full bg-surface-container-low text-neutral-muted shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Not opened yet</span>
+            </span>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+
+</body></html>
